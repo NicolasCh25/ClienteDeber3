@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.control.ScrollPane?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fitToWidth="true"
+            fitToHeight="true"
+            fx:controller="vista.CuestionarioControlador">
+   <Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+         prefHeight="1063.0" prefWidth="600.0"
+         xmlns="http://javafx.com/javafx/25"
+         xmlns:fx="http://javafx.com/fxml/1">
+
+
+      <children>
+
+         <Label layoutX="188.0" layoutY="14.0" text="Cuestionario Aplicaciones Distribuidas">
+            <font>
+               <Font name="Arial Bold" size="12.0" />
+            </font>
+         </Label>
+
+         <Label layoutX="39.0" layoutY="48.0"
+                text="1. ¿Qué clase se utiliza en Java para trabajar con direcciones IP?" />
+
+         <Group layoutX="56.0" layoutY="65.0">
+            <children>
+               <RadioButton fx:id="rad1a" mnemonicParsing="false" text="A) IPAddress" />
+               <RadioButton fx:id="rad1b" layoutY="17.0" mnemonicParsing="false" text="B) InetAddress" />
+               <RadioButton fx:id="rad1c" layoutY="34.0" mnemonicParsing="false" text="C) NetAddress" />
+               <RadioButton fx:id="rad1d" layoutY="51.0" mnemonicParsing="false" text="D) SocketAddress" />
+            </children>
+         </Group>
+
+         <Label layoutX="39.0" layoutY="140.0" text="2. ¿Qué protocolo utiliza DatagramSocket?" />
+
+         <RadioButton fx:id="rad2a" layoutX="56.0" layoutY="157.0" text="A) TCP" />
+         <RadioButton fx:id="rad2b" layoutX="56.0" layoutY="174.0" text="B) HTTP" />
+         <RadioButton fx:id="rad2c" layoutX="56.0" layoutY="191.0" text="C) UDP" />
+         <RadioButton fx:id="rad2d" layoutX="56.0" layoutY="208.0" text="D) FTP" />
+
+         <Label layoutX="39.0" layoutY="232.0" text="3. ¿Cuál es la función de DatagramPacket?" />
+
+         <RadioButton fx:id="rad3a" layoutX="56.0" layoutY="249.0" text="A) Crear conexiones seguras" />
+         <RadioButton fx:id="rad3b" layoutX="56.0" layoutY="266.0" text="B) Enviar y recibir paquetes de datos" />
+         <RadioButton fx:id="rad3c" layoutX="56.0" layoutY="283.0" text="C) Compilar código Java" />
+         <RadioButton fx:id="rad3d" layoutX="56.0" layoutY="300.0" text="D) Ejecutar hilos" />
+
+         <Label layoutX="39.0" layoutY="318.0" text="4. ¿Qué representa 'localhost'?" />
+
+         <RadioButton fx:id="rad4a" layoutX="56.0" layoutY="335.0" text="A) Una página web" />
+         <RadioButton fx:id="rad4b" layoutX="56.0" layoutY="352.0" text="B) Una red externa" />
+         <RadioButton fx:id="rad4c" layoutX="56.0" layoutY="369.0" text="C) La misma computadora" />
+         <RadioButton fx:id="rad4d" layoutX="56.0" layoutY="386.0" text="D) Un servidor remoto" />
+
+         <Label layoutX="36.0" layoutY="403.0"
+                text="5. ¿Qué método convierte una IP en un objeto InetAddress?" />
+
+         <RadioButton fx:id="rad5a" layoutX="56.0" layoutY="420.0" text="A) getIP()" />
+         <RadioButton fx:id="rad5b" layoutX="56.0" layoutY="437.0" text="B) getByName()" />
+         <RadioButton fx:id="rad5c" layoutX="56.0" layoutY="454.0" text="C) getAddress()" />
+         <RadioButton fx:id="rad5d" layoutX="56.0" layoutY="471.0" text="D) parseIP()" />
+
+         <Label layoutX="37.0" layoutY="488.0"
+                text="6. ¿Qué puerto debe coincidir entre cliente y servidor?" />
+
+         <RadioButton fx:id="rad6a" layoutX="55.0" layoutY="505.0" text="A) Puerto del sistema" />
+         <RadioButton fx:id="rad6b" layoutX="55.0" layoutY="522.0" text="B) Puerto del router" />
+         <RadioButton fx:id="rad6c" layoutX="55.0" layoutY="539.0" text="C) Puerto del servidor" />
+         <RadioButton fx:id="rad6d" layoutX="55.0" layoutY="556.0" text="D) Puerto del navegador" />
+
+         <Label layoutX="37.0" layoutY="573.0" text="7. ¿Qué hace entrada.getAddress()?" />
+
+         <RadioButton fx:id="rad7a" layoutX="55.0" layoutY="590.0" text="A) Devuelve el puerto del servidor" />
+         <RadioButton fx:id="rad7b" layoutX="55.0" layoutY="607.0" text="B) Devuelve la IP del cliente" />
+         <RadioButton fx:id="rad7c" layoutX="55.0" layoutY="624.0" text="C) Devuelve el mensaje" />
+         <RadioButton fx:id="rad7d" layoutX="55.0" layoutY="641.0" text="D) Cierra la conexión" />
+
+         <Label layoutX="37.0" layoutY="658.0"
+                text="8. ¿Qué tipo de comunicación usa DatagramSocket?" />
+
+         <RadioButton fx:id="rad8a" layoutX="51.0" layoutY="675.0" text="A) Orientada a conexión" />
+         <RadioButton fx:id="rad8b" layoutX="51.0" layoutY="692.0" text="B) Sin conexión" />
+         <RadioButton fx:id="rad8c" layoutX="51.0" layoutY="709.0" text="C) Persistente" />
+         <RadioButton fx:id="rad8d" layoutX="51.0" layoutY="726.0" text="D) HTTP" />
+
+         <Label layoutX="33.0" layoutY="743.0"
+                text="9. ¿Qué ocurre si el puerto del cliente no coincide con el del servidor?" />
+
+         <RadioButton fx:id="rad9a" layoutX="48.0" layoutY="760.0" text="A) Funciona más rápido" />
+         <RadioButton fx:id="rad9b" layoutX="48.0" layoutY="777.0" text="B) Se compila más rápido" />
+         <RadioButton fx:id="rad9c" layoutX="48.0" layoutY="794.0" text="C) No se establece comunicación" />
+         <RadioButton fx:id="rad9d" layoutX="48.0" layoutY="811.0" text="D) Se ejecuta automáticamente" />
+
+         <Label layoutX="32.0" layoutY="828.0"
+                text="10. ¿Qué método se usa para convertir un String a bytes en Java?" />
+
+         <RadioButton fx:id="rad10a" layoutX="48.0" layoutY="845.0" text="A) toBytes()" />
+         <RadioButton fx:id="rad10b" layoutX="48.0" layoutY="862.0" text="B) convertBytes()" />
+         <RadioButton fx:id="rad10c" layoutX="48.0" layoutY="879.0" text="C) getBytes()" />
+         <RadioButton fx:id="rad10d" layoutX="48.0" layoutY="896.0" text="D) parseBytes()" />
+
+         <Button fx:id="btnenviar"
+                 layoutX="214.0" layoutY="940.0"
+                 mnemonicParsing="false"
+                 text="Enviar Respuestas"
+                 onAction="#enviarRespuesta"/>
+
+         <Label fx:id="lblrespuestas"
+                layoutX="251.0" layoutY="996.0"
+                text="Resultado"/>
+
+      </children>
+   </Pane>
+</ScrollPane>
